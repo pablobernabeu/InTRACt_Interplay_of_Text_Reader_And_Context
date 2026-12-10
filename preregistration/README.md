@@ -1,0 +1,50 @@
+# InTRACt analysis and reproducibility
+
+The study uses simulation to assess precision for the reading-time and
+difficulty-rating hypotheses. The code and design specifications are available
+here. The pilot sample, its derived summaries and calibration values, and
+previously generated design-analysis tables are withheld during the licence
+review. Story texts and the original protocol and supplementary materials are
+held in the private project archive.
+
+## Design analysis
+
+Run the commands below from this directory. The original R environment is
+recorded in [renv.lock](renv.lock) for R 4.6.1.
+
+```bash
+Rscript -e 'renv::restore(lockfile = "renv.lock", library = "renv-library", prompt = FALSE)'
+```
+
+Set `R_LIBS` to this directory's `renv-library` before running the scripts.
+
+```bash
+Rscript design_analysis/run_design_analysis.R
+Rscript design_analysis/solve_at_095.R
+Rscript design_analysis/solve_at_bf10.R
+Rscript design_analysis/run_variance_sensitivity.R
+```
+
+The first script generates simulated readings and produces the sweeps used by
+the subsequent scripts. Each sweep is cached with the settings that generated
+it. `INTRACT_WORKERS`, `INTRACT_N_SIMS` and `INTRACT_N_SIMS_2` set the worker
+and replicate counts. The [precision figure script](figures/make_precision_figure.R)
+reads the resulting precision sweep.
+
+To run [the ordinal simulation](design_analysis/run_ordinal_analysis.R), set
+`INTRACT_RATED_RATE` explicitly to an assumed fraction in (0, 1]. Sweeps for a
+different assumption should use a fresh local cache. The script calls
+[summarise_ordinal.R](design_analysis/summarise_ordinal.R) after running the
+grid. Ordinal outputs stay local.
+
+## Count script and theory
+
+The [count script](count_script/lets_story_summary.py) is distributed with
+[synthetic test scenarios](count_script/tests/README.md). Run it with
+`--help` for input and output options. Keep real exports, summaries and
+manifests in controlled storage.
+
+The [theory object](theory/intract.theory.yaml), the
+[prior-derivation rules](priors/prior_derivation.md), and the
+[literature search record](literature/scopus_search_record.md) document the
+study's theoretical and bibliographic inputs.

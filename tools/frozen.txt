@@ -1,0 +1,13 @@
+# Files that must stay as they were issued. tools/guard.py refuses a change that
+# modifies, deletes or moves one, but allows adding a file under a pattern. To change
+# a frozen file on purpose, delete its line here in the same commit. Patterns are
+# fnmatch, from the repository root, and * also matches across folders.
+
+# The count-script versions supplied to the data controller on 7 August and
+# 18 September 2026, and the instruction sheet sent with the first, kept as sent.
+preregistration/count_script/lets_story_summary_2026-08-05.py
+preregistration/count_script/lets_story_summary.py
+
+# The frozen prior-derivation rules, cited by SHA-256 in preregistration/README.md.
+# A change before in-principle acceptance is recorded there with a new checksum.
+preregistration/priors/prior_derivation.md

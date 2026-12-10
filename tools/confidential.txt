@@ -1,0 +1,39 @@
+# Material that must never enter this public repository. tools/guard.py refuses a
+# staged or pushed file whose path matches a pattern here. Patterns are fnmatch,
+# from the repository root, and * also matches across folders. The root .gitignore
+# keeps most of these out of `git add`, and this list also stops a forced add, a
+# copy under another folder and a commit by a tool that ignores .gitignore.
+
+# Story texts and pilot materials are withheld while licensing is under review.
+*private-data/*
+*story_texts/data/*
+*stories.csv.xz
+*pages.csv
+*sample_v1/*
+*sample_v2/*
+*INTRACT_pilot_sample*
+*/sweeps/ordinal_*
+*minimum_texts_ordinal.csv
+*preregistration/drafts/*
+*preregistration/supplementary.*
+*Oxford-40k-stories/*
+*StoryReview*
+
+# Correspondence and open-item trackers exchanged with the data controller.
+*InTRACt_open_items*
+
+# The count script's deliverables, computed from the data controller's export.
+*lets_story_summary_data_for_oxford.csv
+*lets_story_manifest_for_oxford.html
+
+# Publisher PDFs fetched from a personal Zotero library (register item RS-12).
+*downloaded_papers_zotero_keys/*
+
+# Credentials.
+*.Renviron
+*.env
+*.pem
+*.pfx
+*.p12
+*id_rsa*
+*credentials.json

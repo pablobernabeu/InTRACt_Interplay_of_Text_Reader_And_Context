@@ -1,0 +1,51 @@
+# Operating-system and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+
+# The Scopus API key belongs in ~/.Renviron, never in the repository
+.Renviron
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node dependencies are restored from mindmap/source/package-lock.json with
+# npm ci, so the installed copy is never tracked.
+node_modules/
+
+# Local Claude Code state
+.claude/worktrees/
+.claude/settings.local.json
+
+# Quarto's undated outputs, renamed by preregistration/_rename-output.R
+preregistration/preregistration.pdf
+preregistration/preregistration.html
+preregistration/preregistration.tex
+
+# The count script's deliverables derive from the data controller's export and
+# are deposited elsewhere, never committed here
+lets_story_summary_data_for_oxford.csv
+lets_story_manifest_for_oxford.html
+
+# Keep restricted inputs and local analysis outputs out of the public repository.
+private-data/
+/preregistration/story_texts/data/
+/preregistration/Oxford-40k-stories/
+/preregistration/design_analysis/sweeps/
+/preregistration/design_analysis/minimum_texts*.csv
+/preregistration/design_analysis/precision_sweep.csv
+/preregistration/design_analysis/variance_sensitivity.csv
+/preregistration/design_analysis/session_info*.txt
+
+# The count script's test scenarios write a synthetic export into a folder each
+preregistration/count_script/tests/v2_*/
+preregistration/count_script/tests/v3_*/
