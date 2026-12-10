@@ -2,10 +2,11 @@
 
 The study uses simulation to assess precision for the reading-time and
 difficulty-rating hypotheses. The code and design specifications are available
-here. The pilot sample, its derived summaries and calibration values, and
-previously generated design-analysis tables are withheld during the licence
-review. Story texts and the original protocol and supplementary materials are
-held in the private project archive.
+here. The pilot sample, its derived summaries and calibration values, and the
+archived preregistration tables are withheld during the licence review. The
+[conference poster](../poster/) includes its own simulation outputs. Story
+texts and the original protocol and supplementary materials are held in the
+private project archive.
 
 ## Design analysis
 

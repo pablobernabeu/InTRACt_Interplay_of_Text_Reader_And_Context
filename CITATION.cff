@@ -5,7 +5,7 @@ abstract: >-
   Public source materials for a study of how the language of machine-generated
   stories relates to children's reading pace in a multilingual storytelling app.
   Includes the design simulation code, theory object, literature-search materials
-  and count script with synthetic tests.
+  and count script with synthetic tests, as well as the conference poster.
 type: software
 authors:
   - given-names: Pablo
@@ -27,7 +27,7 @@ authors:
     family-names: Murphy
     affiliation: Department of Education, University of Oxford
     orcid: https://orcid.org/0000-0001-9399-0653
-repository-code: https://github.com/pablobernabeu/InTRACt-public
+repository-code: https://github.com/pablobernabeu/InTRACt_Interplay_of_Text_Reader_And_Context
 license:
   - MIT
   - CC-BY-NC-4.0

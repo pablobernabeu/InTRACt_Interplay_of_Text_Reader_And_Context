@@ -8,8 +8,8 @@ its own.
 Copyright (c) 2026 University of Oxford. Licensed under the MIT License, whose text is in
 [`LICENSE`](LICENSE). It covers the source code:
 
-- R, Python and JavaScript scripts, wherever they are;
-- the lintr configuration (`.lintr.R`);
+- R, Python, JavaScript and Lua scripts, wherever they are;
+- the Typst templates in `poster/layout/` and the lintr configuration (`.lintr.R`);
 - the GitHub workflow in `.github/`;
 - the design specifications in `preregistration/design_analysis/*.json`, which the simulation
   scripts read as input.
@@ -18,11 +18,21 @@ Copyright (c) 2026 University of Oxford. Licensed under the MIT License, whose t
 
 Copyright (c) 2026 the InTRACt authors. Licensed under the Creative Commons
 Attribution-NonCommercial 4.0 International License,
-<https://creativecommons.org/licenses/by-nc/4.0/>. It covers the theory object, figures, bibliography,
-literature-search materials and documentation included here. You may share and adapt them for non-commercial purposes,
-provided you give appropriate credit, link to the licence and indicate any changes.
+<https://creativecommons.org/licenses/by-nc/4.0/>. It covers the theory object, conference
+poster and its data, figures, bibliography, literature-search materials and documentation
+included here. You may share and adapt them for non-commercial purposes, provided you give
+appropriate credit, link to the licence and indicate any changes.
 
 ## Withheld material
 
 Story texts and pilot sample materials are currently withheld pending licence
 review. The licences in this repository cover the materials included here.
+
+## Third-party poster materials
+
+- The citation style `poster/layout/apa7.csl` comes from the Citation Style Language
+  project under the Creative Commons Attribution-ShareAlike 3.0 License named in its header.
+- The Figtree fonts in `poster/fonts/` are under the SIL Open Font License 1.1
+  in [`poster/fonts/LICENSE-Figtree.txt`](poster/fonts/LICENSE-Figtree.txt).
+- The logos in `poster/img/` belong to their respective owners. Reuse requires
+  permission from those owners.

@@ -1,9 +1,9 @@
 # InTRACt: Interplay of Text, Reader And Context in children's digital reading comprehension
 
 This is the public source snapshot for InTRACt. It contains the study overview,
-design simulation code, theory object, literature-search materials and count
-script with synthetic tests. The protocol drafts, supplement and poster are
-held in the private project archive during this review.
+design simulation code, theory object, literature-search materials, count
+script with synthetic tests, and conference poster. The protocol drafts and
+supplement are held in the private project archive during this review.
 
 ## About the project
 
@@ -61,6 +61,7 @@ All confirmatory analyses will use Bayesian crossed-effects models, in which rea
 
 - [Analysis and reproducibility](preregistration/README.md) covers the design
   analysis, theory, literature search and count-script tests.
+- [Conference poster](poster/) includes the screen and print PDFs and their build materials.
 - [Conceptual framework](mindmap/source/mindmap.html) is the source of the figure
   above.
 
@@ -85,4 +86,4 @@ The code is released under [MIT](LICENSE). See the
 ## Contact
 
 Questions and comments are welcome through the
-[issue tracker](https://github.com/pablobernabeu/InTRACt-public/issues).
+[issue tracker](https://github.com/pablobernabeu/InTRACt_Interplay_of_Text_Reader_And_Context/issues).
