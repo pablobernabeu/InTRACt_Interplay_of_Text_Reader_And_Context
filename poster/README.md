@@ -1,5 +1,10 @@
 # The language on the screen: children's reading in a multilingual story app
 
+> Note added on 12 December 2026: this page describes the study as it stood when the poster was
+> printed, in October 2026. The study has since changed from a Registered Report to a
+> preregistration on the Open Science Framework, to be registered before the logs are analysed,
+> and its hypotheses have been revised. The poster and the rest of this page are unchanged.
+
 A conference poster on InTRACt (Interplay of Text, Reader And Context), a study of how the
 language of AI-written stories relates to children's reading in a story app. InTRACt is part of
 the [LiFT project](https://www.education.ox.ac.uk/project/lift-learning-in-families-through-technology/)
