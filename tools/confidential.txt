@@ -42,6 +42,13 @@ old_summary*
 # Publisher PDFs fetched from a personal Zotero library (register item RS-12).
 *downloaded_papers_zotero_keys/*
 
+# Drafts of the third parser's frozen records, which the frozen records replace.
+*decision_rules_v*_DRAFT*
+
+# A third-party file whose source states no licence. The feature pipeline checks it
+# against the SHA-256 that its configuration gives beside the file's sources.
+*features/config/stanza/resources.json
+
 # Credentials.
 *.Renviron
 *.env
