@@ -18,10 +18,10 @@ poster/data/design_analysis/*
 poster/data/scopus_*
 
 # The count-script versions supplied to the data controller on 7 August and
-# 18 September 2026, and the instruction sheet sent with the first, kept as sent.
+# 18 September 2026, kept as sent.
 preregistration/count_script/lets_story_summary_2026-08-05.py
 preregistration/count_script/lets_story_summary.py
 
 # The frozen prior-derivation rules, cited by SHA-256 in preregistration/README.md.
-# A change before in-principle acceptance is recorded there with a new checksum.
+# A change before registration is recorded there with a new checksum.
 preregistration/priors/prior_derivation.md

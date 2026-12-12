@@ -12,17 +12,17 @@ instead of the state being checked, so commits made before a pattern was added a
 held to it too.
 
 Frozen files (tools/frozen.txt) are outputs that must stay as they were issued: the
-printed poster and the files it was built from, the archived protocol drafts, the
-count-script versions supplied to the data controller and the frozen prior rules.
-A change may add a file under a frozen pattern, which is how a new draft is
-archived, but may not modify, delete or rename one. To change a frozen file on
+printed poster and the files it was built from, the count-script versions supplied
+to the data controller and the frozen prior rules. A change may add a file under a
+frozen pattern but may not modify, delete or rename one. To change a frozen file on
 purpose, remove its pattern from tools/frozen.txt in the same commit, so the
 decision shows in the diff. The list is read from the state being checked.
 
 Confidential patterns (tools/confidential.txt) name material that must never enter
-this public repository: the data controller's deliveries as received, the count
+this public repository: the data controller's deliveries as received, the material
+this snapshot withholds, such as the story texts and the pilot sample, the count
 script's outputs, publisher PDFs and credentials. A staged or pushed file matching
-one fails, and so does any file larger than MAX_BYTES, or than its limit in LARGER.
+one fails, and so does any file larger than MAX_BYTES.
 
 In both lists, one pattern per line in fnmatch syntax, matched against the path from
 the repository root, where * also matches across folders. Text after # is a comment.

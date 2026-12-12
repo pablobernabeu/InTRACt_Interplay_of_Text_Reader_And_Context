@@ -5,6 +5,12 @@ design simulation code, theory object, literature-search materials, count
 script with synthetic tests, and conference poster. The protocol drafts and
 supplement are held in the private project archive during this review.
 
+> Note added on 12 December 2026: the hypotheses, sample and analyses described
+> below, the theory object and the design simulation code are those of the
+> protocol as it stood in October 2026. The study has since changed from a
+> Registered Report to a preregistration on the Open Science Framework, to be
+> registered before the logs are analysed, and its hypotheses have been revised.
+
 ## About the project
 
 How does the language of a story relate to how quickly a child reads it? And does that relation change with the child's age, or when the app reads the story aloud?

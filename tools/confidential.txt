@@ -4,7 +4,9 @@
 # keeps most of these out of `git add`, and this list also stops a forced add, a
 # copy under another folder and a commit by a tool that ignores .gitignore.
 
-# Story texts and pilot materials are withheld while licensing is under review.
+# Story texts and pilot materials are withheld while licensing is under review. The
+# protocol, its supplement, their rendered drafts and the model-timing runs stay in
+# the private project archive.
 *private-data/*
 *story_texts/data/*
 *stories.csv.xz
@@ -16,15 +18,26 @@
 *minimum_texts_ordinal.csv
 *preregistration/drafts/*
 *preregistration/supplementary.*
+*preregistration/preregistration.*
+*InTRACt preregistration draft*
+*design_analysis/model_timing/*
 *Oxford-40k-stories/*
 *StoryReview*
+
+# The data controller's session-level data under their delivered names: the sample
+# and the export the count script ran on.
+*ls_oxford_data_table_sample*
+*lets_story_export*
 
 # Correspondence and open-item trackers exchanged with the data controller.
 *InTRACt_open_items*
 
-# The count script's deliverables, computed from the data controller's export.
+# The count script's deliverables, computed from the data controller's export, and
+# the copy of the 7 August summary that the revised version's test reads.
 *lets_story_summary_data_for_oxford.csv
 *lets_story_manifest_for_oxford.html
+*/old_summary*
+old_summary*
 
 # Publisher PDFs fetched from a personal Zotero library (register item RS-12).
 *downloaded_papers_zotero_keys/*

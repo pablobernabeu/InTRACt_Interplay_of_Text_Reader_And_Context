@@ -1,12 +1,14 @@
 # InTRACt analysis and reproducibility
 
 The study uses simulation to assess precision for the reading-time and
-difficulty-rating hypotheses. The code and design specifications are available
-here. The pilot sample, its derived summaries and calibration values, and the
-archived preregistration tables are withheld during the licence review. The
-[conference poster](../poster/) includes its own simulation outputs. Story
-texts and the original protocol and supplementary materials are held in the
-private project archive.
+difficulty-rating hypotheses. The code and design specifications here are
+those of the design analysis of October 2026, made for the hypotheses of that
+version of the protocol. The protocol was revised in November 2026. The revised
+protocol, its supplement, the later design runs behind its current
+requirements and the story texts are held in the private project archive. The
+pilot sample, its derived summaries and calibration values, and the archived
+preregistration tables are withheld during the licence review. The
+[conference poster](../poster/) includes its own simulation outputs.
 
 ## Design analysis
 
@@ -42,10 +44,13 @@ grid. Ordinal outputs stay local.
 
 The [count script](count_script/lets_story_summary.py) is distributed with
 [synthetic test scenarios](count_script/tests/README.md). Run it with
-`--help` for input and output options. Keep real exports, summaries and
-manifests in controlled storage.
+`--help` for input and output options. The script and its tests need Python
+3.8 or later and nothing outside the standard library. Keep real exports,
+summaries and manifests in controlled storage.
 
-The [theory object](theory/intract.theory.yaml), the
-[prior-derivation rules](priors/prior_derivation.md), and the
+The [theory object](theory/intract.theory.yaml), in its version of October
+2026, the [prior-derivation rules](priors/prior_derivation.md), and the
 [literature search record](literature/scopus_search_record.md) document the
-study's theoretical and bibliographic inputs.
+study's theoretical and bibliographic inputs. The prior-derivation rules are
+frozen, and the SHA-256 checksum of the file, with LF line endings, is
+`fcbd560887ab847e9ff85b5785340ecaa151b6e017cfa2db4bce30bfb10240e3`.

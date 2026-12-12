@@ -8,9 +8,10 @@ its own.
 Copyright (c) 2026 University of Oxford. Licensed under the MIT License, whose text is in
 [`LICENSE`](LICENSE). It covers the source code:
 
-- R, Python, JavaScript and Lua scripts, wherever they are;
+- R, Python, JavaScript, Lua and shell scripts, wherever they are, the git hook in
+  `.githooks/` among them;
 - the Typst templates in `poster/layout/` and the lintr configuration (`.lintr.R`);
-- the GitHub workflow in `.github/`;
+- the GitHub workflows and the Dependabot configuration in `.github/`;
 - the design specifications in `preregistration/design_analysis/*.json`, which the simulation
   scripts read as input.
 
